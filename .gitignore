@@ -1,0 +1,8 @@
+# 2npw-cfb59c
+*.pyc
+.DS_Store
+*.class
+*.lock.bak
+.venv/
+target/
+# m9zj-d2e8
